@@ -2,7 +2,7 @@
 
 📋 Project Overview
 
-This project automates the Login Page functionality of TryTestingThis using Selenium WebDriver with Python.
+This project automates the Login Page functionality of TryTestingThis using Selenium WebDriver with Python. 
 
 The framework is developed using the Page Object Model (POM) design pattern to improve code readability, maintainability, and reusability.
 
